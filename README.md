@@ -126,6 +126,13 @@ The release workflow checks the tag against `manifest.json` and `versions.json`,
 | `src/settings.ts` | Settings tab |
 | `src/main.ts` | Plugin wiring |
 
+## Contributing
+
+Bug reports, feature requests, questions, and suggested changes go through
+[GitHub issues](https://github.com/iiimonfiiire/obsidian-tk/issues/new/choose). Only collaborators can open pull requests, and
+collaborator access is by invitation. To suggest a code change, link a branch
+from your fork in a "Suggested change" issue. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## License
 
 MIT
