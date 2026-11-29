@@ -1,0 +1,29 @@
+name: Suggested change
+description: Offer a code change from a branch in your fork.
+labels: [suggested change]
+body:
+  - type: markdown
+    attributes:
+      value: Only collaborators can open pull requests. Link your fork's branch here, and the maintainer will review it.
+  - type: input
+    id: branch
+    attributes:
+      label: Branch link
+      placeholder: https://github.com/<you>/<fork>/tree/<branch>
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: What the change does
+      description: The behavior before and after, and any related issue.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: The tests pass on the branch.
+          required: true
+        - label: New behavior has tests.
